@@ -1,5 +1,7 @@
 # Signal — Email OSINT Workspace
 
+Here is the website link: https://peaceful-manatee-87b424.netlify.app
+
 A small, static learning prototype based on the **Simple Email Search Tool** proposal. It helps a researcher search public web indexes for an email address, review the results, and record a four-source report.
 
 ## Run locally
