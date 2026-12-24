@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101722">
+  <meta name="description" content="A simple, responsible OSINT learning tool for reviewing public search results for an email address.">
+  <title>Signal / Email OSINT Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail" aria-label="Application">
+      <a class="brand" href="#top" aria-label="Signal home"><span class="brand-mark">S</span><span>signal<span class="brand-dot">.</span></span></a>
+      <div class="rail-label">WORKSPACE</div>
+      <a class="rail-link active" href="#search"><span class="rail-icon">⌕</span> Email search</a>
+      <a class="rail-link" href="#method"><span class="rail-icon">◷</span> Method & ethics</a>
+      <div class="rail-bottom"><span class="status-pip"></span><span>LOCAL SESSION</span></div>
+    </aside>
+
+    <main id="top">
+      <header class="topbar"><div class="breadcrumb">OSINT LAB <span>/</span> EMAIL LOOKUP</div><div class="top-meta"><span class="private-icon">◈</span> No account required</div></header>
+      <section class="intro" id="search">
+        <div class="intro-copy"><div class="eyebrow"><span class="live-dot"></span> FIELD NOTE 001 <span class="eyebrow-line"></span> PUBLIC WEB</div>
+          <h1>Follow the<br><em>public signal.</em></h1>
+          <p class="lead">A focused email search workspace for learning how public information can leave a digital footprint.</p>
+        </div>
+        <div class="intro-card"><div class="card-index">01 — SCOPE</div><div class="scope-icon">◎</div><strong>Public sources only.</strong><p>Search pages are opened for you to review. You decide what counts as a result and record it here.</p><div class="card-rule"></div><span class="micro">NO LOGIN CHECKS &nbsp;·&nbsp; NO PRIVATE DATA</span></div>
+      </section>
+
+      <section class="search-panel panel">
+        <div class="section-heading"><div><span class="step">01</span><h2>Set your search target</h2></div><span class="section-note">Use an address you own or are authorized to research.</span></div>
+        <label class="field-label" for="email">EMAIL ADDRESS</label>
+        <div class="input-row"><div class="input-wrap"><span class="at">@</span><input id="email" type="email" autocomplete="off" placeholder="name@example.com" maxlength="254" aria-describedby="privacy-note"></div><button id="start" class="button primary">Prepare searches <span>↗</span></button></div>
+        <div class="consent"><label class="checkline"><input id="consent" type="checkbox"><span class="custom-check"></span><span>I understand the address will be sent to the search providers I open.</span></label><span id="privacy-note" class="privacy-note">Your address stays in this browser; it is not saved by this app.</span></div>
+        <p id="form-message" class="form-message" role="status"></p>
+      </section>
+
+      <section id="results-section" class="results-section hidden">
+        <div class="results-top"><div><div class="eyebrow muted">02 — REVIEW</div><h2>Source check <span class="target" id="target-label"></span></h2></div><button id="new-search" class="button ghost">New search <span>＋</span></button></div>
+        <div class="notice"><span>i</span><p>Each search opens in a new tab. Review the results there, then record your observation below. A search result is a lead, not proof that an account belongs to someone.</p></div>
+        <div id="sources" class="source-list"></div>
+        <div class="report-actions"><div class="completion" id="completion">0 of 4 sources reviewed</div><button id="download" class="button secondary">Export report <span>↓</span></button></div>
+      </section>
+
+      <section id="method" class="method-grid">
+        <div class="method panel"><div class="eyebrow muted">THE METHOD</div><h2>Search. Review.<br>Record what you see.</h2><ol><li><span>1</span> Enter an authorized email address.</li><li><span>2</span> Open selected public search queries.</li><li><span>3</span> Review results and record a cautious finding.</li></ol></div>
+        <div class="ethics panel"><div class="eyebrow amber">RESPONSIBLE USE</div><h2>Keep the scope clear.</h2><p>Only use this tool for your own address or research you are authorized to conduct. It does not access private accounts, test passwords, bypass protections, or verify that an account exists.</p><p class="ethics-foot">“No public information found” does not mean an account does not exist.</p></div>
+      </section>
+      <footer><span>SIGNAL / EMAIL OSINT WORKSPACE</span><span>LEARNING PROTOTYPE &nbsp;·&nbsp; V1.0</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
